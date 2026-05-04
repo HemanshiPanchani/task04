@@ -1,0 +1,30 @@
+HYPOTHESIS TESTING SUMMARY
+==========================
+Test: Chi-Squared + Z-Test for Proportions (A/B Test)
+Date: May 2025
+
+GROUPS
+------
+Control (A):   1000 users, 240 conversions, CVR = 24.0%
+Treatment (B): 1000 users, 274 conversions, CVR = 27.4%
+
+HYPOTHESES
+----------
+H0: CVR_A = CVR_B  (no effect)
+H1: CVR_B > CVR_A  (new layout improves CVR)
+Alpha: 0.05
+
+RESULTS
+-------
+Chi² Statistic: 3.0270
+P-Value (one-tailed): 0.0409
+Z-Statistic: 1.7398
+95% CI Lift: [-0.43%, 7.23%]
+
+DECISION: REJECT H₀
+
+CONCLUSION
+----------
+The new website layout produced a statistically significant
+increase in conversion rate (+3.4%). We reject H0 with
+95.9% confidence. Recommend immediate full deployment.
